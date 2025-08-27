@@ -31,6 +31,10 @@ impl Configurables {
     }
 }
 
+pub fn conf() -> Configurables {
+    Configurables::new()
+}
+
 pub struct RecBytes {
     buf: Bytes,
 }
@@ -47,6 +51,9 @@ impl RecBytes {
     }
     pub fn bytes(self) -> Bytes {
         self.buf
+    }
+    pub fn bytecode_hash(self) -> b256 {
+        std::hash::sha256(self.buf)
     }
 }
 pub fn current_script() -> Result<RecBytes, RecErr> {
