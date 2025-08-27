@@ -1,0 +1,10 @@
+[project]
+authors = ["igi-111"]
+description = "A library to manipulate configurables and fetch bytecode at runtime"
+entry = "main.sw"
+license = "Apache-2.0"
+version = "0.1.0"
+name = "reconf"
+repository = "https://github.com/IGI-111/reconf"
+
+[dependencies]
