@@ -41,6 +41,7 @@ The ABI file for this script should contain the following section (notice the of
 You can load its bytecode during its execution, reconfigure it and get the resulting bytecode:
 ```sway
 let bytecode = current_script()
+  .unwrap()
   .conf(0x123456789ABCDEF0u64, 560)
   .conf(
     0x123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0,
