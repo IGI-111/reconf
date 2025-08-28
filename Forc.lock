@@ -1,7 +1,16 @@
 [[package]]
+name = "bytecode"
+version = "0.26.1"
+source = "registry+bytecode?0.26.1#QmYA2woBH2KKMz1Fupir5PyqvWjBwqB6UQnJGQdVRvF28b!"
+dependencies = ["std"]
+
+[[package]]
 name = "reconf"
 source = "member"
-dependencies = ["std"]
+dependencies = [
+    "bytecode",
+    "std",
+]
 
 [[package]]
 name = "std"
